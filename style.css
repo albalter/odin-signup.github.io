@@ -1,0 +1,116 @@
+@font-face {
+    font-family: 'Roboto Bk';
+    src: url('Roboto-Black.woff2') format('woff2'),
+         url('Roboto-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Norse';
+    src: url('fonts/Norse.woff2') format('woff2'),
+        url('fonts/Norse.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+}
+.sidebar {
+    background-image: url("img/smithy.avif");
+    flex-grow:1;
+    width: 1000px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.registrationForm{
+    flex-grow:2;
+}
+
+.footer {
+  color:aliceblue;
+  font-size: small;
+  text-align: center; 
+}
+.logo {
+    background-color: rgb(255,255,255,0.3);
+    color: white;
+    font-family: 'Norse', Helvetica, sans-serif;
+    font-size: 84px;
+    min-width: 100%;
+    text-align: center;    
+}
+
+a, a:visited {
+    text-decoration: none;    
+    color: rgb(20, 146, 87);
+}
+
+.footer a {
+    color: rgb(224, 224, 224);
+}
+
+.registrationForm {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.registrationForm p {
+    font-weight: bold;
+}
+
+.registrationForm {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;   
+    background-color: rgb(240,240,240);
+    padding-left: 25px;
+}
+
+.inputFields {
+    padding: 0.5rem 0 0 1rem;
+    background-color: white;
+    box-shadow: 0 0 10px 0 gray;
+    margin-left: -21px;
+}
+
+.odinLogo {
+    padding: 10px 0px -10px 0px;
+    margin-bottom: -8px;
+    width: 60px;
+    height: 80px;
+}
+
+.blurb {
+    margin-top: 5rem;
+}
+
+.inputColumns {
+    
+    display: flex;
+    flex-direction: row;
+}
+    
+.column {
+    padding : 0px 0 20px 0;
+}
+
+label {
+    font-size: 0.8rem;
+    letter-spacing: 0.2rem;
+}
+
+button {
+    margin-top: 2rem;
+    border-radius: 5px;
+    padding: 0.7rem 2rem;
+    color: white;
+    background-color: rgb(20, 146, 87);
+}
+
+
